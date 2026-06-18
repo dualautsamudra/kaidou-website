@@ -13,7 +13,6 @@ export const contact = {
 
   hours: [
     "Senin - Jumat : 08.00 - 17.00",
-    "Sabtu : Libur",
-    "Minggu : Libur",
+    "Sabtu - Minggu : Libur",
   ],
 };
