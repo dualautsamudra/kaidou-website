@@ -3,6 +3,7 @@ import HeroSection from "@/components/HeroSection";
 import WhyKaidou from "@/components/WhyKaidou";
 import ProgramSection from "@/components/ProgramSection";
 import GallerySection from "@/components/GallerySection";
+import AboutSection from "@/components/AboutSection";
 
 export default function Home() {
   return (
@@ -12,6 +13,7 @@ export default function Home() {
       <WhyKaidou />
       <ProgramSection/>
       <GallerySection/>
+      <AboutSection/>
     </>
   );
 }
