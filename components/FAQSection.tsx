@@ -3,7 +3,7 @@ import {
   AccordionContent,
   AccordionItem,
   AccordionTrigger,
-} from "@/components/ui/accordion";
+} from "@/components/ui/accordian";
 
 const faqs = [
   {
@@ -65,6 +65,7 @@ export default function FAQSection() {
 
         <Accordion
           type="single"
+          collapsible
           className="w-full"
         >
           {faqs.map((faq, index) => (
