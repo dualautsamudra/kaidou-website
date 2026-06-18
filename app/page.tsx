@@ -1,10 +1,10 @@
-import Navbar from "@/components/Navbar";
-import HeroSection from "@/components/HeroSection";
-import WhyKaidou from "@/components/WhyKaidou";
-import ProgramSection from "@/components/ProgramSection";
-import GallerySection from "@/components/GallerySection";
-import AboutSection from "@/components/AboutSection";
-import FAQSection from "@/components/FAQSection";
+import Navbar from "@/components/layout/Navbar";
+import HeroSection from "@/components/sections/HeroSection";
+import WhyKaidou from "@/components/sections/WhyKaidou";
+import ProgramSection from "@/components/sections/ProgramSection";
+import GallerySection from "@/components/sections/GallerySection";
+import AboutSection from "@/components/sections/AboutSection";
+import FAQSection from "@/components/sections/FAQSection";
 
 export default function Home() {
   return (

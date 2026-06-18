@@ -4,39 +4,40 @@ import {
   AccordionItem,
   AccordionTrigger,
 } from "@/components/ui/accordian";
+import { faqs } from "@/lib/faq";
 
-const faqs = [
-  {
-    question: "Berapa syarat usia untuk mengikuti program Magang?",
-    answer:
-      "Umumnya peserta berusia 18–30 tahun, namun dapat berbeda sesuai kebutuhan perusahaan Jepang.",
-  },
-  {
-    question: "Apa perbedaan Magang dan Tokutei Ginou?",
-    answer:
-      "Magang ditujukan untuk peserta baru yang ingin memperoleh pengalaman kerja di Jepang, sedangkan Tokutei Ginou ditujukan bagi peserta yang telah memenuhi syarat keahlian dan kemampuan bahasa Jepang.",
-  },
-  {
-    question: "Apakah harus bisa bahasa Jepang sebelum mendaftar?",
-    answer:
-      "Tidak. SO Kaidou Gakuin menyediakan pelatihan bahasa Jepang sebelum proses seleksi perusahaan.",
-  },
-  {
-    question: "Berapa lama proses keberangkatan?",
-    answer:
-      "Rata-rata 6 hingga 12 bulan tergantung hasil seleksi perusahaan, proses dokumen, dan penerbitan COE.",
-  },
-  {
-    question: "Apakah pengurusan visa dibantu?",
-    answer:
-      "Ya. Kami mendampingi peserta mulai dari pelatihan, pengurusan dokumen, hingga keberangkatan ke Jepang.",
-  },
-  {
-    question: "Bagaimana cara mendaftar?",
-    answer:
-      "Pendaftaran dapat dilakukan melalui Google Form atau langsung menghubungi admin melalui WhatsApp.",
-  },
-];
+// const faqs = [
+//   {
+//     question: "Berapa syarat usia untuk mengikuti program Magang?",
+//     answer:
+//       "Umumnya peserta berusia 18–30 tahun, namun dapat berbeda sesuai kebutuhan perusahaan Jepang.",
+//   },
+//   {
+//     question: "Apa perbedaan Magang dan Tokutei Ginou?",
+//     answer:
+//       "Magang ditujukan untuk peserta baru yang ingin memperoleh pengalaman kerja di Jepang, sedangkan Tokutei Ginou ditujukan bagi peserta yang telah memenuhi syarat keahlian dan kemampuan bahasa Jepang.",
+//   },
+//   {
+//     question: "Apakah harus bisa bahasa Jepang sebelum mendaftar?",
+//     answer:
+//       "Tidak. SO Kaidou Gakuin menyediakan pelatihan bahasa Jepang sebelum proses seleksi perusahaan.",
+//   },
+//   {
+//     question: "Berapa lama proses keberangkatan?",
+//     answer:
+//       "Rata-rata 6 hingga 12 bulan tergantung hasil seleksi perusahaan, proses dokumen, dan penerbitan COE.",
+//   },
+//   {
+//     question: "Apakah pengurusan visa dibantu?",
+//     answer:
+//       "Ya. Kami mendampingi peserta mulai dari pelatihan, pengurusan dokumen, hingga keberangkatan ke Jepang.",
+//   },
+//   {
+//     question: "Bagaimana cara mendaftar?",
+//     answer:
+//       "Pendaftaran dapat dilakukan melalui Google Form atau langsung menghubungi admin melalui WhatsApp.",
+//   },
+// ];
 
 export default function FAQSection() {
   return (

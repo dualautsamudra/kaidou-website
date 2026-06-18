@@ -1,5 +1,6 @@
 import Image from "next/image";
-import ThemeToggle from "./ThemeToggle";
+import ThemeToggle from "../ThemeToggle";
+import { navigation } from "@/lib/navigation";
 
 import {
   Sheet,
@@ -9,14 +10,14 @@ import {
 
 import { Menu } from "lucide-react";
 
-const menus = [
-  "Home",
-  "Program",
-  "Gallery",
-  "About",
-  "FAQ",
-  "Contact",
-];
+// const menus = [
+//   "Home",
+//   "Program",
+//   "Gallery",
+//   "About",
+//   "FAQ",
+//   "Contact",
+// ];
 
 export default function Navbar() {
   return (
@@ -37,15 +38,14 @@ export default function Navbar() {
 
         {/* Desktop Navigation */}
         <div className="hidden md:flex items-center gap-8">
-          {menus.map((menu) => (
-            <a
-              key={menu}
-              href="#"
-              className="text-sm font-medium tracking-wide transition-colors hover:text-red-600"
-            >
-              {menu}
-            </a>
-          ))}
+          {navigation.map((item) => (
+  <a
+    key={item.label}
+    href={item.href}
+  >
+    {item.label}
+  </a>
+))}
         </div>
 
         {/* Desktop Action */}
@@ -80,15 +80,14 @@ export default function Navbar() {
             <SheetContent side="right">
               <div className="mt-10 flex flex-col gap-6">
 
-                {menus.map((menu) => (
-                  <a
-                    key={menu}
-                    href="#"
-                    className="text-base font-medium"
-                  >
-                    {menu}
-                  </a>
-                ))}
+                {navigation.map((item) => (
+  <a
+    key={item.label}
+    href={item.href}
+  >
+    {item.label}
+  </a>
+))}
 
                 <div className="border-t pt-6">
 

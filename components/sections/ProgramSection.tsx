@@ -1,34 +1,5 @@
 import Image from "next/image";
-
-const programs = [
-  {
-    title: "Program Magang Jepang",
-    image: "/gallery/magang-1.jpeg",
-
-    description:
-      "Program magang kerja di Jepang yang memberikan kesempatan peserta untuk memperoleh pengalaman kerja internasional sekaligus meningkatkan kemampuan bahasa Jepang.",
-
-    form:
-      "https://forms.gle/RniY8iiTrmmWkh9z7",
-
-    button:
-      "Daftar Program Magang",
-  },
-
-  {
-    title: "Program Tokutei Ginou",
-    image: "/gallery/tg.jpeg",
-
-    description:
-      "Program kerja profesional di Jepang melalui visa Tokutei Ginou dengan peluang karir jangka panjang dan penghasilan yang kompetitif.",
-
-    form:
-      "https://forms.gle/xw2cRwtvcjyj86Bh7",
-
-    button:
-      "Daftar Tokutei Ginou",
-  },
-];
+import { programs } from "@/lib/program";
 
 export default function ProgramSection() {
   return (
@@ -64,19 +35,14 @@ export default function ProgramSection() {
           {programs.map((program) => (
             <div
               key={program.title}
-              className="
-                overflow-hidden
-                rounded-3xl
-                border
-                bg-background
-                shadow-sm
-              "
+              className="overflow-hidden rounded-3xl border bg-background shadow-sm"
             >
               <div className="relative h-72">
                 <Image
                   src={program.image}
                   alt={program.title}
                   fill
+                  sizes="(max-width: 1024px) 100vw, 50vw"
                   className="object-cover"
                 />
               </div>
@@ -92,22 +58,12 @@ export default function ProgramSection() {
                 </p>
 
                 <a
-                  href={program.form}
+                  href={program.formUrl}
                   target="_blank"
                   rel="noopener noreferrer"
-                  className="
-                    inline-flex
-                    rounded-lg
-                    bg-red-600
-                    px-6
-                    py-3
-                    font-semibold
-                    text-white
-                    transition
-                    hover:bg-red-700
-                  "
+                  className="inline-flex rounded-lg bg-red-600 px-6 py-3 font-semibold text-white transition hover:bg-red-700"
                 >
-                  {program.button}
+                  Daftar Sekarang
                 </a>
 
               </div>

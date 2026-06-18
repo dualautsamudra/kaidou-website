@@ -1,23 +1,24 @@
 import Image from "next/image";
+import { galleries } from "@/lib/gallery";
+// const galleries = [
+//   {
+//     title: "Mensetsu",
+//     image: "/gallery/mensetsu-1.jpg",
+//   },
+//   {
+//     title: "Pelatihan",
+//     image: "/gallery/pelatihan-1.jpeg",
+//   },
+//   {
+//     title: "Pembelajaran",
+//     image: "/gallery/pembelajaran-1.jpeg",
+//   },
+//   {
+//     title: "Keberangkatan",
+//     image: "/gallery/keberangkatan-1.jpeg",
+//   },
+// ];
 
-const galleries = [
-  {
-    title: "Mensetsu",
-    image: "/gallery/mensetsu-1.jpg",
-  },
-  {
-    title: "Pelatihan",
-    image: "/gallery/pelatihan-1.jpeg",
-  },
-  {
-    title: "Pembelajaran",
-    image: "/gallery/pembelajaran-1.jpeg",
-  },
-  {
-    title: "Keberangkatan",
-    image: "/gallery/keberangkatan-1.jpeg",
-  },
-];
 
 export default function GallerySection() {
   return (
