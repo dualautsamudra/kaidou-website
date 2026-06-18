@@ -4,65 +4,23 @@ import {
   AccordionItem,
   AccordionTrigger,
 } from "@/components/ui/accordian";
-import { faqs } from "@/lib/faq";
 
-// const faqs = [
-//   {
-//     question: "Berapa syarat usia untuk mengikuti program Magang?",
-//     answer:
-//       "Umumnya peserta berusia 18–30 tahun, namun dapat berbeda sesuai kebutuhan perusahaan Jepang.",
-//   },
-//   {
-//     question: "Apa perbedaan Magang dan Tokutei Ginou?",
-//     answer:
-//       "Magang ditujukan untuk peserta baru yang ingin memperoleh pengalaman kerja di Jepang, sedangkan Tokutei Ginou ditujukan bagi peserta yang telah memenuhi syarat keahlian dan kemampuan bahasa Jepang.",
-//   },
-//   {
-//     question: "Apakah harus bisa bahasa Jepang sebelum mendaftar?",
-//     answer:
-//       "Tidak. SO Kaidou Gakuin menyediakan pelatihan bahasa Jepang sebelum proses seleksi perusahaan.",
-//   },
-//   {
-//     question: "Berapa lama proses keberangkatan?",
-//     answer:
-//       "Rata-rata 6 hingga 12 bulan tergantung hasil seleksi perusahaan, proses dokumen, dan penerbitan COE.",
-//   },
-//   {
-//     question: "Apakah pengurusan visa dibantu?",
-//     answer:
-//       "Ya. Kami mendampingi peserta mulai dari pelatihan, pengurusan dokumen, hingga keberangkatan ke Jepang.",
-//   },
-//   {
-//     question: "Bagaimana cara mendaftar?",
-//     answer:
-//       "Pendaftaran dapat dilakukan melalui Google Form atau langsung menghubungi admin melalui WhatsApp.",
-//   },
-// ];
+import Container from "@/components/common/Container";
+import SectionTitle from "@/components/common/SectionTitle";
+import { faqs } from "@/lib/faq";
 
 export default function FAQSection() {
   return (
-    <section
+    <Container
       id="faq"
       className="bg-muted/30 py-24"
     >
-      <div className="mx-auto max-w-4xl px-6">
-
-        <div className="mb-14 text-center">
-
-          <p className="font-semibold uppercase tracking-widest text-red-600">
-            FAQ
-          </p>
-
-          <h2 className="mt-3 text-4xl font-bold">
-            Pertanyaan yang Sering Ditanyakan
-          </h2>
-
-          <p className="mt-4 text-muted-foreground">
-            Temukan jawaban dari pertanyaan yang paling sering
-            diajukan oleh calon peserta SO Kaidou Gakuin.
-          </p>
-
-        </div>
+      <div className="mx-auto max-w-4xl">
+        <SectionTitle
+          badge="FAQ"
+          title="Pertanyaan yang Sering Ditanyakan"
+          description="Temukan jawaban dari pertanyaan yang paling sering diajukan oleh calon peserta SO Kaidou Gakuin."
+        />
 
         <Accordion
           type="single"
@@ -78,14 +36,13 @@ export default function FAQSection() {
                 {faq.question}
               </AccordionTrigger>
 
-              <AccordionContent className="text-muted-foreground leading-7">
+              <AccordionContent className="leading-7 text-muted-foreground">
                 {faq.answer}
               </AccordionContent>
             </AccordionItem>
           ))}
         </Accordion>
-
       </div>
-    </section>
+    </Container>
   );
 }
