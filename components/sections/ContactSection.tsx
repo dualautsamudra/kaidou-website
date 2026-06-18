@@ -1,0 +1,133 @@
+import {
+  MapPin,
+  Phone,
+  Mail,
+  Clock3,
+} from "lucide-react";
+
+import Container from "@/components/common/Container";
+import SectionTitle from "@/components/common/SectionTitle";
+import { contact } from "@/lib/contact";
+
+export default function ContactSection() {
+  return (
+    <section
+      id="contact"
+      className="py-24 bg-muted/30"
+    >
+      <Container>
+
+        <SectionTitle
+          badge="HUBUNGI KAMI"
+          title="Siap Memulai Karir di Jepang?"
+          description="Tim SO Kaidou Gakuin siap membantu Anda mendapatkan informasi mengenai Program Magang maupun Tokutei Ginou."
+        />
+
+        <div className="mt-16 grid gap-12 lg:grid-cols-2">
+
+          {/* Informasi */}
+          <div className="space-y-8">
+
+            <div className="flex items-start gap-4">
+              <MapPin className="mt-1 h-6 w-6 text-red-600" />
+
+              <div>
+                <h3 className="font-semibold">
+                  Alamat
+                </h3>
+
+                <p className="text-muted-foreground">
+                  {contact.address}
+                </p>
+              </div>
+            </div>
+
+            <div className="flex items-start gap-4">
+              <Phone className="mt-1 h-6 w-6 text-red-600" />
+
+              <div>
+                <h3 className="font-semibold">
+                  Telepon / WhatsApp
+                </h3>
+
+                <p className="text-muted-foreground">
+                  {contact.phone}
+                </p>
+              </div>
+            </div>
+
+            <div className="flex items-start gap-4">
+              <Mail className="mt-1 h-6 w-6 text-red-600" />
+
+              <div>
+                <h3 className="font-semibold">
+                  Email
+                </h3>
+
+                <p className="text-muted-foreground">
+                  {contact.email}
+                </p>
+              </div>
+            </div>
+
+            <div className="flex items-start gap-4">
+              <Clock3 className="mt-1 h-6 w-6 text-red-600" />
+
+              <div>
+                <h3 className="font-semibold">
+                  Jam Operasional
+                </h3>
+
+                {contact.hours.map((item) => (
+                  <p
+                    key={item}
+                    className="text-muted-foreground"
+                  >
+                    {item}
+                  </p>
+                ))}
+              </div>
+            </div>
+
+          </div>
+
+          {/* Maps Placeholder */}
+<div className="overflow-hidden rounded-2xl border shadow-sm">
+  <iframe
+    src={contact.embedMap}
+    width="100%"
+    height="450"
+    loading="lazy"
+    referrerPolicy="no-referrer-when-downgrade"
+    className="border-0"
+  />
+  <div className="mt-6">
+  <a
+    href={contact.maps}
+    target="_blank"
+    rel="noopener noreferrer"
+    className="
+      inline-flex
+      w-full
+      items-center
+      justify-center
+      rounded-xl
+      bg-red-600
+      px-6
+      py-3
+      font-semibold
+      text-white
+      transition
+      hover:bg-red-700
+    "
+  >
+    Buka di Google Maps
+  </a>
+</div>
+</div>
+        </div>
+
+      </Container>
+    </section>
+  );
+}
