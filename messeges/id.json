@@ -1,0 +1,22 @@
+{
+  "navbar": {
+    "home": "Home",
+    "program": "Program",
+    "gallery": "Galeri",
+    "about": "Tentang",
+    "faq": "FAQ",
+    "contact": "Kontak"
+  },
+
+  "hero": {
+    "badge": "🇯🇵 Berdiri Sejak 2016 • 500+ Alumni • 10+ Mitra Jepang",
+
+    "title": "Wujudkan Karir Impian di Jepang Bersama LPK SO Kaidou Gakuin",
+
+    "description": "Bersama LPK SO Kaidou Gakuin, raih kesempatan bekerja, belajar, dan berkembang di Jepang melalui Program Magang dan Tokutei Ginou yang terpercaya.",
+
+    "internship": "Daftar Magang",
+
+    "tokutei": "Daftar Tokutei Ginou"
+  }
+}
