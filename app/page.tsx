@@ -6,6 +6,9 @@ import GallerySection from "@/components/sections/GallerySection";
 import AboutSection from "@/components/sections/AboutSection";
 import FAQSection from "@/components/sections/FAQSection";
 import ContactSection from "@/components/sections/ContactSection";
+import FloatingWhatsapp from "@/components/common/FloatingWhatsapp";
+import { contact } from "@/lib/contact";
+import Footer from "@/components/sections/Footer";
 
 export default function Home() {
   return (
@@ -18,6 +21,11 @@ export default function Home() {
       <AboutSection/>
       <FAQSection/>
       <ContactSection/>
+      <FloatingWhatsapp
+  whatsapp={contact.whatsapp}
+  message={contact.message}
+/>
+<Footer/>
     </>
   );
 }

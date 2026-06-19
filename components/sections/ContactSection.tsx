@@ -3,6 +3,7 @@ import {
   Phone,
   Mail,
   Clock3,
+  MessageCircle,
 } from "lucide-react";
 
 import Container from "@/components/common/Container";
@@ -13,10 +14,9 @@ export default function ContactSection() {
   return (
     <section
       id="contact"
-      className="py-24 bg-muted/30"
+      className="bg-muted/30 py-24"
     >
       <Container>
-
         <SectionTitle
           badge="HUBUNGI KAMI"
           title="Siap Memulai Karir di Jepang?"
@@ -51,7 +51,7 @@ export default function ContactSection() {
                 </h3>
 
                 <p className="text-muted-foreground">
-                  {contact.phone}
+                  {contact.whatsapp}
                 </p>
               </div>
             </div>
@@ -89,44 +89,72 @@ export default function ContactSection() {
               </div>
             </div>
 
+            {/* CTA WhatsApp */}
+            <a
+              href={contact.whatsapp}
+              target="_blank"
+              rel="noopener noreferrer"
+              className="
+                inline-flex
+                items-center
+                gap-2
+                rounded-xl
+                bg-green-600
+                px-6
+                py-3
+                font-semibold
+                text-white
+                transition
+                hover:bg-green-700
+              "
+            >
+              <MessageCircle className="h-5 w-5" />
+              Chat via WhatsApp
+            </a>
+
           </div>
 
-          {/* Maps Placeholder */}
-<div className="overflow-hidden rounded-2xl border shadow-sm">
-  <iframe
-    src={contact.embedMap}
-    width="100%"
-    height="450"
-    loading="lazy"
-    referrerPolicy="no-referrer-when-downgrade"
-    className="border-0"
-  />
-  <div className="mt-6">
-  <a
-    href={contact.maps}
-    target="_blank"
-    rel="noopener noreferrer"
-    className="
-      inline-flex
-      w-full
-      items-center
-      justify-center
-      rounded-xl
-      bg-red-600
-      px-6
-      py-3
-      font-semibold
-      text-white
-      transition
-      hover:bg-red-700
-    "
-  >
-    Buka di Google Maps
-  </a>
-</div>
-</div>
-        </div>
+          {/* Google Maps */}
+          <div className="overflow-hidden rounded-2xl border shadow-sm">
 
+            <iframe
+              src={contact.embedMap}
+              width="100%"
+              height="450"
+              loading="lazy"
+              referrerPolicy="no-referrer-when-downgrade"
+              className="border-0"
+            />
+
+            <div className="p-5">
+
+              <a
+                href={contact.maps}
+                target="_blank"
+                rel="noopener noreferrer"
+                className="
+                  inline-flex
+                  w-full
+                  items-center
+                  justify-center
+                  rounded-xl
+                  bg-red-600
+                  px-6
+                  py-3
+                  font-semibold
+                  text-white
+                  transition
+                  hover:bg-red-700
+                "
+              >
+                Buka di Google Maps
+              </a>
+
+            </div>
+
+          </div>
+
+        </div>
       </Container>
     </section>
   );
