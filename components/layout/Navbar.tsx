@@ -2,11 +2,7 @@ import Image from "next/image";
 import ThemeToggle from "../ThemeToggle";
 import { navigation } from "@/lib/navigation";
 
-import {
-  Sheet,
-  SheetContent,
-  SheetTrigger,
-} from "@/components/ui/sheet";
+import { Sheet, SheetContent, SheetTrigger } from "@/components/ui/sheet";
 
 import { Menu } from "lucide-react";
 
@@ -23,7 +19,6 @@ export default function Navbar() {
   return (
     <nav className="sticky top-0 z-50 border-b bg-white/95 backdrop-blur supports-[backdrop-filter]:bg-white/80">
       <div className="mx-auto flex h-20 max-w-7xl items-center justify-between px-6">
-
         {/* Logo */}
         <div className="flex items-center">
           <Image
@@ -39,18 +34,14 @@ export default function Navbar() {
         {/* Desktop Navigation */}
         <div className="hidden md:flex items-center gap-8">
           {navigation.map((item) => (
-  <a
-    key={item.label}
-    href={item.href}
-  >
-    {item.label}
-  </a>
-))}
+            <a key={item.label} href={item.href}>
+              {item.label}
+            </a>
+          ))}
         </div>
 
         {/* Desktop Action */}
         <div className="hidden md:flex items-center gap-4">
-
           {/* Language Switch */}
           <button
             className="
@@ -79,18 +70,13 @@ export default function Navbar() {
 
             <SheetContent side="right">
               <div className="mt-10 flex flex-col gap-6">
-
                 {navigation.map((item) => (
-  <a
-    key={item.label}
-    href={item.href}
-  >
-    {item.label}
-  </a>
-))}
+                  <a key={item.label} href={item.href}>
+                    {item.label}
+                  </a>
+                ))}
 
                 <div className="border-t pt-6">
-
                   <button
                     className="
                       mb-4
@@ -106,14 +92,12 @@ export default function Navbar() {
                   </button>
 
                   <ThemeToggle />
-
                 </div>
               </div>
             </SheetContent>
           </Sheet>
         </div>
-
       </div>
     </nav>
   );
-}   
+}

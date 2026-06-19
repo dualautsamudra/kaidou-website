@@ -3,10 +3,7 @@ import { stats } from "@/lib/stats";
 
 export default function HeroSection() {
   return (
-    <section
-      id="home"
-      className="relative overflow-hidden"
-    >
+    <section id="home" className="relative overflow-hidden">
       {/* Background */}
       <div className="absolute inset-0">
         <Image
@@ -23,7 +20,6 @@ export default function HeroSection() {
       {/* Content */}
       <div className="relative mx-auto flex min-h-[92vh] max-w-7xl items-center px-6">
         <div className="max-w-3xl text-white">
-
           <span className="mb-6 inline-flex items-center rounded-full border border-white/20 bg-white/10 px-5 py-2 text-sm font-medium backdrop-blur">
             🇯🇵 Berdiri Sejak 2016 • 500+ Alumni • 10+ Mitra Jepang
           </span>
@@ -33,13 +29,12 @@ export default function HeroSection() {
           </h1>
 
           <p className="mb-8 max-w-2xl text-lg text-gray-200 md:text-xl">
-            Bersama LPK SO Kaidou Gakuin, raih kesempatan bekerja,
-            belajar, dan berkembang di Jepang melalui program
-            Magang dan Tokutei Ginou yang terpercaya.
+            Bersama LPK SO Kaidou Gakuin, raih kesempatan bekerja, belajar, dan
+            berkembang di Jepang melalui program Magang dan Tokutei Ginou yang
+            terpercaya.
           </p>
 
           <div className="flex flex-col gap-4 sm:flex-row">
-
             <a
               href="https://forms.gle/RniY8iiTrmmWkh9z7"
               target="_blank"
@@ -57,7 +52,6 @@ export default function HeroSection() {
             >
               Daftar Tokutei Ginou
             </a>
-
           </div>
 
           {/* Stats */}
@@ -67,17 +61,12 @@ export default function HeroSection() {
                 key={item.label}
                 className="rounded-xl bg-white/10 p-4 text-center backdrop-blur"
               >
-                <h3 className="text-3xl font-bold">
-                  {item.value}
-                </h3>
+                <h3 className="text-3xl font-bold">{item.value}</h3>
 
-                <p className="text-sm text-gray-300">
-                  {item.label}
-                </p>
+                <p className="text-sm text-gray-300">{item.label}</p>
               </div>
             ))}
           </div>
-
         </div>
       </div>
     </section>
