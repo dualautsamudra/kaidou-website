@@ -36,8 +36,16 @@ export default function RootLayout({
         playfairDisplay.variable
       )}
     >
-      <body className="min-h-full flex flex-col">
+<body   className="
+    min-h-screen
+    bg-background
+    text-foreground
+    transition-colors
+    duration-300
+  ">
+  <ThemeProvider>
   {children}
+  </ThemeProvider>
 </body>
     </html>
   );

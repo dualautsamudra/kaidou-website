@@ -8,6 +8,7 @@ import {
 
 import Container from "@/components/common/Container";
 import SectionTitle from "@/components/common/SectionTitle";
+import FadeIn from "../animations/FadeIn";
 
 const advantages = [
   "Pelatihan Bahasa Jepang Intensif",
@@ -23,6 +24,7 @@ export default function AboutSection() {
       className="bg-muted/30 py-24"
     >
       <div className="grid items-center gap-16 lg:grid-cols-2">
+        <FadeIn>
         <div className="relative overflow-hidden rounded-3xl shadow-xl">
           <Image
             src="/gallery/about.jpeg"
@@ -32,6 +34,7 @@ export default function AboutSection() {
             className="h-full w-full object-cover"
           />
         </div>
+        </FadeIn>
 
         <div>
           <SectionTitle
@@ -61,6 +64,7 @@ export default function AboutSection() {
             </div>
           </div>
 
+          <FadeIn>
           <div className="mt-10 grid gap-4">
             {advantages.map((item) => (
               <div
@@ -72,6 +76,7 @@ export default function AboutSection() {
               </div>
             ))}
           </div>
+          </FadeIn>
         </div>
       </div>
     </Container>

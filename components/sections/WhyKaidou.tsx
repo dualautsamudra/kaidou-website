@@ -5,6 +5,10 @@ import {
   Users,
 } from "lucide-react";
 
+import Container from "@/components/common/Container";
+import SectionTitle from "@/components/common/SectionTitle";
+import FadeIn from "@/components/animations/FadeIn";
+
 const features = [
   {
     icon: GraduationCap,
@@ -34,59 +38,24 @@ const features = [
 
 export default function WhyKaidou() {
   return (
-    <section
+    <Container
       id="why-kaidou"
-      className="bg-background py-24"
+      className="py-24"
     >
-      <div className="mx-auto max-w-7xl px-6">
+      <SectionTitle
+        badge="MENGAPA MEMILIH KAMI"
+        title="Mengapa LPK SO Kaidou Gakuin?"
+        description="Kami membantu peserta Indonesia meraih kesempatan berkarir di Jepang melalui pelatihan, pendampingan, dan jaringan perusahaan yang terpercaya."
+      />
 
-        {/* Heading */}
-        <div className="mb-16 text-center">
-          <p className="mb-3 text-red-600 font-semibold">
-            MENGAPA MEMILIH KAMI
-          </p>
+      <div className="grid gap-6 md:grid-cols-2 lg:grid-cols-4">
+        {features.map((feature) => {
+          const Icon = feature.icon;
 
-          <h2 className="text-4xl font-bold">
-            Mengapa LPK SO Kaidou Gakuin?
-          </h2>
-
-          <p className="mx-auto mt-4 max-w-2xl text-muted-foreground">
-            Kami membantu peserta Indonesia meraih
-            kesempatan berkarir di Jepang melalui
-            pelatihan, pendampingan, dan jaringan
-            perusahaan yang terpercaya.
-          </p>
-        </div>
-
-        {/* Cards */}
-        <div className="grid gap-6 md:grid-cols-2 lg:grid-cols-4">
-          {features.map((feature) => {
-            const Icon = feature.icon;
-
-            return (
-              <div
-                key={feature.title}
-                className="
-                  rounded-2xl
-                  border
-                  p-8
-                  transition-all
-                  hover:-translate-y-1
-                  hover:shadow-xl
-                "
-              >
-                <div
-                  className="
-                    mb-5
-                    flex
-                    h-14
-                    w-14
-                    items-center
-                    justify-center
-                    rounded-xl
-                    bg-red-50
-                  "
-                >
+          return (
+            <FadeIn key={feature.title}>
+              <div className="rounded-2xl border bg-background p-8 transition-all duration-300 hover:-translate-y-2 hover:shadow-xl">
+                <div className="mb-5 flex h-14 w-14 items-center justify-center rounded-xl bg-red-50">
                   <Icon className="h-7 w-7 text-red-600" />
                 </div>
 
@@ -98,11 +67,10 @@ export default function WhyKaidou() {
                   {feature.description}
                 </p>
               </div>
-            );
-          })}
-        </div>
-
+            </FadeIn>
+          );
+        })}
       </div>
-    </section>
+    </Container>
   );
 }

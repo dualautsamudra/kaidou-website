@@ -1,103 +1,181 @@
 import Image from "next/image";
-import ThemeToggle from "../ThemeToggle";
-import { navigation } from "@/lib/navigation";
-
-import { Sheet, SheetContent, SheetTrigger } from "@/components/ui/sheet";
-
 import { Menu } from "lucide-react";
 
-// const menus = [
-//   "Home",
-//   "Program",
-//   "Gallery",
-//   "About",
-//   "FAQ",
-//   "Contact",
-// ];
+import ThemeToggle from "../ThemeToggle";
+import Container from "@/components/common/Container";
+
+import { navigation } from "@/lib/navigation";
+
+import {
+  Sheet,
+  SheetContent,
+  SheetTrigger,
+} from "@/components/ui/sheet";
 
 export default function Navbar() {
   return (
-    <nav className="sticky top-0 z-50 border-b bg-white/95 backdrop-blur supports-[backdrop-filter]:bg-white/80">
-      <div className="mx-auto flex h-20 max-w-7xl items-center justify-between px-6">
+    <nav
+      className="
+        sticky
+        top-0
+        z-50
+        border-b
+        border-border
+        bg-background/90
+        text-foreground
+        shadow-sm
+        backdrop-blur-xl
+        supports-[backdrop-filter]:bg-background/70
+      "
+    >
+      <Container className="flex h-20 items-center justify-between">
+
         {/* Logo */}
-        <div className="flex items-center">
+        <a
+          href="#home"
+          className="flex items-center"
+        >
           <Image
             src="/gallery/logo-kaidou.png"
             alt="SO Kaidou Gakuin"
             width={180}
             height={90}
-            className="h-14 w-auto"
             priority
+            className="h-14 w-auto object-contain"
           />
-        </div>
+        </a>
 
         {/* Desktop Navigation */}
-        <div className="hidden md:flex items-center gap-8">
+        <div className="hidden items-center gap-8 md:flex">
           {navigation.map((item) => (
-            <a key={item.label} href={item.href}>
+            <a
+              key={item.label}
+              href={item.href}
+              className="
+                text-sm
+                font-medium
+                text-foreground
+                transition-colors
+                duration-300
+                hover:text-red-600
+              "
+            >
               {item.label}
             </a>
           ))}
         </div>
 
         {/* Desktop Action */}
-        <div className="hidden md:flex items-center gap-4">
-          {/* Language Switch */}
+        <div className="hidden items-center gap-4 md:flex">
+
+          {/* Translation */}
           <button
             className="
-              rounded-md
+              rounded-lg
               border
+              border-border
+              bg-background
               px-3
-              py-1.5
+              py-2
               text-sm
               font-medium
+              text-foreground
+              transition-all
+              duration-300
               hover:bg-muted
             "
           >
             ID | JP
           </button>
 
-          {/* Theme Toggle */}
           <ThemeToggle />
+
         </div>
 
-        {/* Mobile Navigation */}
+        {/* Mobile */}
         <div className="md:hidden">
+
           <Sheet>
-            <SheetTrigger className="flex items-center justify-center">
-              <Menu className="h-6 w-6" />
+
+            <SheetTrigger
+              className="
+                inline-flex
+                h-10
+                w-10
+                items-center
+                justify-center
+                rounded-lg
+                border
+                border-border
+                bg-background
+                text-foreground
+                transition-all
+                duration-300
+                hover:bg-muted
+              "
+            >
+              <Menu className="h-5 w-5" />
             </SheetTrigger>
 
-            <SheetContent side="right">
+            <SheetContent
+              side="right"
+              className="bg-background text-foreground"
+            >
               <div className="mt-10 flex flex-col gap-6">
+
                 {navigation.map((item) => (
-                  <a key={item.label} href={item.href}>
+                  <a
+                    key={item.label}
+                    href={item.href}
+                    className="
+                      text-base
+                      font-medium
+                      text-foreground
+                      transition-colors
+                      duration-300
+                      hover:text-red-600
+                    "
+                  >
                     {item.label}
                   </a>
                 ))}
 
-                <div className="border-t pt-6">
+                <div className="border-t border-border pt-6">
+
                   <button
                     className="
                       mb-4
                       w-full
-                      rounded-md
+                      rounded-lg
                       border
+                      border-border
+                      bg-background
                       px-3
                       py-2
                       text-left
+                      text-sm
+                      font-medium
+                      text-foreground
+                      transition-all
+                      duration-300
+                      hover:bg-muted
                     "
                   >
-                    Bahasa: ID
+                    Bahasa : ID
                   </button>
 
                   <ThemeToggle />
+
                 </div>
+
               </div>
             </SheetContent>
+
           </Sheet>
+
         </div>
-      </div>
+
+      </Container>
     </nav>
   );
 }
