@@ -89,9 +89,9 @@ export default function ContactSection() {
               </div>
             </div>
 
-            {/* CTA WhatsApp */}
+            {/* CTA WhatsApp Magang*/}
             <a
-              href={contact.linkWhatsapp}
+              href={contact.linkWhatsappMagang}
               target="_blank"
               rel="noopener noreferrer"
               className="
@@ -109,7 +109,29 @@ export default function ContactSection() {
               "
             >
               <MessageCircle className="h-5 w-5" />
-              Chat via WhatsApp
+              Chat via WhatsApp untuk Magang
+            </a>
+                        {/* CTA WhatsApp TG*/}
+            <a
+              href={contact.linkWhatsappTg}
+              target="_blank"
+              rel="noopener noreferrer"
+              className="
+                inline-flex
+                items-center
+                gap-2
+                rounded-xl
+                bg-blue-600
+                px-6
+                py-3
+                font-semibold
+                text-white
+                transition
+                hover:bg-blue-700
+              "
+            >
+              <MessageCircle className="h-5 w-5" />
+              Chat via WhatsApp untuk TG
             </a>
 
           </div>
