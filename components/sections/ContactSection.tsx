@@ -91,7 +91,7 @@ export default function ContactSection() {
 
             {/* CTA WhatsApp */}
             <a
-              href={contact.whatsapp}
+              href={contact.linkWhatsapp}
               target="_blank"
               rel="noopener noreferrer"
               className="

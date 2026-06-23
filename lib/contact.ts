@@ -19,4 +19,5 @@ export const contact = {
 
   message:
     "Halo SO Kaidou Gakuin, saya ingin bertanya mengenai Program Magang dan Tokutei Ginou.",
+    linkWhatsapp: "https://wa.me/6281283246286"
 };
