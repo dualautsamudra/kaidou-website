@@ -1,8 +1,10 @@
 import type { Metadata } from "next";
 import { Poppins, Playfair_Display } from "next/font/google";
-import "./globals.css";
-import { cn } from "@/lib/utils";
 import { ThemeProvider } from "@/components/ThemeProvider";
+import { NextIntlClientProvider } from "next-intl";
+import { getLocale, getMessages } from "next-intl/server";
+import { cn } from "@/lib/utils";
+import "../globals.css";
 
 const poppins = Poppins({
   subsets: ["latin"],
@@ -16,19 +18,20 @@ const playfairDisplay = Playfair_Display({
 });
 
 export const metadata: Metadata = {
-  title: "LPK Kaidou | Program Magang dan Tokutei Ginou Jepang",
-  description:
-    "LPK Kaidou menyediakan program Magang dan Tokutei Ginou Jepang.",
+  title: "LPK Kaidou",
 };
 
-export default function RootLayout({
+export default async function LocaleLayout({
   children,
-}: Readonly<{
+}: {
   children: React.ReactNode;
-}>) {
+}) {
+  const locale = await getLocale();
+  const messages = await getMessages();
+
   return (
     <html
-      lang="id"
+      lang={locale}
       suppressHydrationWarning
       className={cn(
         "h-full antialiased",
@@ -36,17 +39,13 @@ export default function RootLayout({
         playfairDisplay.variable
       )}
     >
-<body   className="
-    min-h-screen
-    bg-background
-    text-foreground
-    transition-colors
-    duration-300
-  ">
-  <ThemeProvider>
-  {children}
-  </ThemeProvider>
-</body>
+      <body className="min-h-screen bg-background text-foreground transition-colors duration-300">
+        <ThemeProvider>
+          <NextIntlClientProvider locale={locale} messages={messages}>
+            {children}
+          </NextIntlClientProvider>
+        </ThemeProvider>
+      </body>
     </html>
   );
 }

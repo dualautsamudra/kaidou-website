@@ -1,31 +1,26 @@
-export interface NavigationItem {
-  label: string;
-  href: string;
-}
-
-export const navigation: NavigationItem[] = [
+export const navigation = [
   {
-    label: "Home",
+    key: "home",
     href: "#home",
   },
   {
-    label: "Program",
+    key: "program", 
     href: "#program",
   },
   {
-    label: "Gallery",
+    key: "gallery",
     href: "#gallery",
   },
   {
-    label: "About",
+    key: "about",
     href: "#about",
   },
   {
-    label: "FAQ",
+    key: "faq",
     href: "#faq",
   },
   {
-    label: "Contact",
+    key: "contact",
     href: "#contact",
   },
 ];

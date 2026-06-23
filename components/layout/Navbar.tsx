@@ -1,9 +1,11 @@
+"use client";
+
 import Image from "next/image";
 import { Menu } from "lucide-react";
-
+import { useTranslations } from "next-intl";
+import LanguageToggle from "../LanguageToggle";
 import ThemeToggle from "../ThemeToggle";
 import Container from "@/components/common/Container";
-
 import { navigation } from "@/lib/navigation";
 
 import {
@@ -13,6 +15,8 @@ import {
 } from "@/components/ui/sheet";
 
 export default function Navbar() {
+  const t = useTranslations("navbar");
+
   return (
     <nav
       className="
@@ -22,14 +26,12 @@ export default function Navbar() {
         border-b
         border-border
         bg-background/90
-        text-foreground
-        shadow-sm
         backdrop-blur-xl
+        shadow-sm
         supports-[backdrop-filter]:bg-background/70
       "
     >
       <Container className="flex h-20 items-center justify-between">
-
         {/* Logo */}
         <a
           href="#home"
@@ -49,7 +51,7 @@ export default function Navbar() {
         <div className="hidden items-center gap-8 md:flex">
           {navigation.map((item) => (
             <a
-              key={item.label}
+              key={item.key}
               href={item.href}
               className="
                 text-sm
@@ -60,43 +62,21 @@ export default function Navbar() {
                 hover:text-red-600
               "
             >
-              {item.label}
+              {t(item.key)}
             </a>
           ))}
         </div>
 
-        {/* Desktop Action */}
+        {/* Desktop Actions */}
         <div className="hidden items-center gap-4 md:flex">
-
-          {/* Translation */}
-          <button
-            className="
-              rounded-lg
-              border
-              border-border
-              bg-background
-              px-3
-              py-2
-              text-sm
-              font-medium
-              text-foreground
-              transition-all
-              duration-300
-              hover:bg-muted
-            "
-          >
-            ID | JP
-          </button>
+<LanguageToggle />
 
           <ThemeToggle />
-
         </div>
 
         {/* Mobile */}
         <div className="md:hidden">
-
           <Sheet>
-
             <SheetTrigger
               className="
                 inline-flex
@@ -108,9 +88,7 @@ export default function Navbar() {
                 border
                 border-border
                 bg-background
-                text-foreground
-                transition-all
-                duration-300
+                transition
                 hover:bg-muted
               "
             >
@@ -122,59 +100,31 @@ export default function Navbar() {
               className="bg-background text-foreground"
             >
               <div className="mt-10 flex flex-col gap-6">
-
                 {navigation.map((item) => (
                   <a
-                    key={item.label}
+                    key={item.key}
                     href={item.href}
                     className="
                       text-base
                       font-medium
                       text-foreground
                       transition-colors
-                      duration-300
                       hover:text-red-600
                     "
                   >
-                    {item.label}
+                    {t(item.key)}
                   </a>
                 ))}
 
                 <div className="border-t border-border pt-6">
-
-                  <button
-                    className="
-                      mb-4
-                      w-full
-                      rounded-lg
-                      border
-                      border-border
-                      bg-background
-                      px-3
-                      py-2
-                      text-left
-                      text-sm
-                      font-medium
-                      text-foreground
-                      transition-all
-                      duration-300
-                      hover:bg-muted
-                    "
-                  >
-                    Bahasa : ID
-                  </button>
+<LanguageToggle />
 
                   <ThemeToggle />
-
                 </div>
-
               </div>
             </SheetContent>
-
           </Sheet>
-
         </div>
-
       </Container>
     </nav>
   );
