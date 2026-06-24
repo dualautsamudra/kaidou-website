@@ -69,6 +69,27 @@
     "title": "500+ Alumni",
     "description": "Ratusan alumni telah berhasil berangkat dan bekerja di Jepang melalui SO Kaidou Gakuin."
   }
+},
+"gallery": {
+  "badge": "GALERI KEGIATAN",
+  "title": "Dokumentasi Kegiatan SO Kaidou Gakuin",
+  "description": "Beberapa dokumentasi kegiatan pelatihan, pembelajaran, mensetsu, dan keberangkatan peserta menuju Jepang.",
+
+  "interview": {
+    "title": "Mensetsu"
+  },
+
+  "training": {
+    "title": "Pelatihan"
+  },
+
+  "learning": {
+    "title": "Pembelajaran"
+  },
+
+  "departure": {
+    "title": "Keberangkatan"
+  }
 }
   
 }

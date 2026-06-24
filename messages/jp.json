@@ -68,5 +68,26 @@
       "description": "特定技能ビザによる専門就労プログラム。",
       "button": "特定技能に応募"
     }
+  },
+"gallery": {
+  "badge": "活動ギャラリー",
+  "title": "SO Kaidou Gakuinの活動記録",
+  "description": "日本へ出発するまでの面接、日本語学習、研修、出国の様子をご紹介します。",
+
+  "interview": {
+    "title": "面接"
+  },
+
+  "training": {
+    "title": "研修"
+  },
+
+  "learning": {
+    "title": "日本語学習"
+  },
+
+  "departure": {
+    "title": "出国"
   }
+}
 }

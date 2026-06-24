@@ -1,23 +1,23 @@
 export interface GalleryItem {
-  title: string;
+  key: string;
   image: string;
 }
 
 export const galleries: GalleryItem[] = [
   {
-    title: "Mensetsu",
+    key: "interview",
     image: "/gallery/mensetsu-1.jpg",
   },
   {
-    title: "Pelatihan",
+    key: "training",
     image: "/gallery/pelatihan-1.jpeg",
   },
   {
-    title: "Pembelajaran",
+    key: "learning",
     image: "/gallery/pembelajaran-1.jpeg",
   },
   {
-    title: "Keberangkatan",
+    key: "departure",
     image: "/gallery/keberangkatan-1.jpeg",
   },
 ];
