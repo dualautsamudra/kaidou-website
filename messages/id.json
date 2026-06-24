@@ -41,56 +41,65 @@
       "description": "Program kerja profesional di Jepang dengan visa Tokutei Ginou.",
       "button": "Daftar Tokutei Ginou"
     }
-  }
-  ,
-"whyKaidou": {
-  "badge": "MENGAPA MEMILIH KAMI",
-
-  "title": "Mengapa LPK SO Kaidou Gakuin?",
-
-  "description": "Kami membantu peserta Indonesia meraih kesempatan berkarir di Jepang melalui pelatihan, pendampingan, dan jaringan perusahaan yang terpercaya.",
-
-  "language": {
-    "title": "Pelatihan Bahasa Jepang",
-    "description": "Pembelajaran bahasa Jepang yang terstruktur untuk menghadapi kehidupan dan pekerjaan di Jepang."
   },
+  "whyKaidou": {
+    "badge": "MENGAPA MEMILIH KAMI",
 
-  "partner": {
-    "title": "10+ Mitra Jepang",
-    "description": "Bekerja sama dengan berbagai perusahaan dan TSK di Jepang sejak tahun 2016."
+    "title": "Mengapa LPK SO Kaidou Gakuin?",
+
+    "description": "Kami membantu peserta Indonesia meraih kesempatan berkarir di Jepang melalui pelatihan, pendampingan, dan jaringan perusahaan yang terpercaya.",
+
+    "language": {
+      "title": "Pelatihan Bahasa Jepang",
+      "description": "Pembelajaran bahasa Jepang yang terstruktur untuk menghadapi kehidupan dan pekerjaan di Jepang."
+    },
+
+    "partner": {
+      "title": "10+ Mitra Jepang",
+      "description": "Bekerja sama dengan berbagai perusahaan dan TSK di Jepang sejak tahun 2016."
+    },
+
+    "visa": {
+      "title": "Pendampingan Visa",
+      "description": "Proses administrasi dan keberangkatan didampingi hingga peserta tiba di Jepang."
+    },
+
+    "alumni": {
+      "title": "500+ Alumni",
+      "description": "Ratusan alumni telah berhasil berangkat dan bekerja di Jepang melalui SO Kaidou Gakuin."
+    }
   },
+  "gallery": {
+    "badge": "GALERI KEGIATAN",
+    "title": "Dokumentasi Kegiatan SO Kaidou Gakuin",
+    "description": "Beberapa dokumentasi kegiatan pelatihan, pembelajaran, mensetsu, dan keberangkatan peserta menuju Jepang.",
 
-  "visa": {
-    "title": "Pendampingan Visa",
-    "description": "Proses administrasi dan keberangkatan didampingi hingga peserta tiba di Jepang."
+    "interview": {
+      "title": "Mensetsu"
+    },
+
+    "training": {
+      "title": "Pelatihan"
+    },
+
+    "learning": {
+      "title": "Pembelajaran"
+    },
+
+    "departure": {
+      "title": "Keberangkatan"
+    }
   },
+  "about": {
+    "badge": "TENTANG KAMI",
+    "title": "SO Kaidou Gakuin",
+    "description": "SO Kaidou Gakuin merupakan lembaga pelatihan kerja yang berdiri sejak tahun 2016 dan berfokus pada penempatan tenaga kerja Indonesia ke Jepang melalui Program Magang dan Tokutei Ginou. Hingga saat ini kami telah membantu lebih dari 500 peserta bekerja di Jepang serta menjalin kerja sama dengan lebih dari 10 perusahaan dan organisasi penerima di Jepang.",
 
-  "alumni": {
-    "title": "500+ Alumni",
-    "description": "Ratusan alumni telah berhasil berangkat dan bekerja di Jepang melalui SO Kaidou Gakuin."
-  }
-},
-"gallery": {
-  "badge": "GALERI KEGIATAN",
-  "title": "Dokumentasi Kegiatan SO Kaidou Gakuin",
-  "description": "Beberapa dokumentasi kegiatan pelatihan, pembelajaran, mensetsu, dan keberangkatan peserta menuju Jepang.",
-
-  "interview": {
-    "title": "Mensetsu"
-  },
-
-  "training": {
-    "title": "Pelatihan"
-  },
-
-  "learning": {
-    "title": "Pembelajaran"
-  },
-
-  "departure": {
-    "title": "Keberangkatan"
+    "advantages": {
+      "language": "Pelatihan Bahasa Jepang Intensif",
+      "visa": "Pengurusan Visa & Dokumen",
+      "interview": "Persiapan Mensetsu (Interview)",
+      "departure": "Pendampingan Keberangkatan"
+    }
   }
 }
-  
-}
-
