@@ -89,5 +89,30 @@
   "departure": {
     "title": "出国"
   }
+},
+"faq": {
+  "badge": "FAQ",
+  "title": "よくある質問",
+  "description": "SO Kaidou Gakuinへの入校を検討されている方からよくいただく質問をまとめました。",
+
+  "internship": {
+    "question": "技能実習制度とは何ですか？",
+    "answer": "技能実習制度は、日本企業で約3年間働きながら技能や技術を学ぶ制度です。"
+  },
+
+  "tokutei": {
+    "question": "特定技能とは何ですか？",
+    "answer": "特定技能は、一定の技能と日本語能力を持つ外国人が日本で専門的に働くための在留資格です。"
+  },
+
+  "language": {
+    "question": "日本語が話せなくても大丈夫ですか？",
+    "answer": "はい。すべての参加者はSO Kaidou Gakuinで日本語教育を受けます。"
+  },
+
+  "departure": {
+    "question": "出国までどのくらいかかりますか？",
+    "answer": "企業の選考や書類手続きの進行状況によって異なります。"
+  }
 }
 }

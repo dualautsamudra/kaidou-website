@@ -90,6 +90,31 @@
   "departure": {
     "title": "Keberangkatan"
   }
+},
+"faq": {
+  "badge": "FAQ",
+  "title": "Pertanyaan yang Sering Ditanyakan",
+  "description": "Temukan jawaban dari pertanyaan yang paling sering diajukan oleh calon peserta SO Kaidou Gakuin.",
+
+  "internship": {
+    "question": "Apa itu Program Magang Jepang?",
+    "answer": "Program Magang Jepang adalah program pelatihan kerja di perusahaan Jepang selama kurang lebih tiga tahun."
+  },
+
+  "tokutei": {
+    "question": "Apa itu Tokutei Ginou?",
+    "answer": "Tokutei Ginou merupakan visa kerja yang memungkinkan peserta bekerja secara profesional di Jepang."
+  },
+
+  "language": {
+    "question": "Apakah harus bisa Bahasa Jepang?",
+    "answer": "Tidak. Seluruh peserta akan mendapatkan pelatihan Bahasa Jepang di SO Kaidou Gakuin."
+  },
+
+  "departure": {
+    "question": "Berapa lama proses keberangkatan?",
+    "answer": "Waktu keberangkatan bergantung pada proses seleksi perusahaan dan pengurusan dokumen."
+  }
 }
   
 }
