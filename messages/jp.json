@@ -24,5 +24,22 @@
     "alumni": "卒業生",
     "partner": "日本企業",
     "since": "設立"
+  },
+  "program": {
+    "badge": "プログラム",
+    "title": "日本でのキャリアを選ぶ",
+    "description": "SO Kaidou Gakuinは、インドネシアの参加者が日本で働く機会を得るためのプログラムを提供しています。",
+
+    "internship": {
+      "title": "技能実習プログラム",
+      "description": "3年間の日本での研修・就労プログラム。",
+      "button": "技能実習に応募"
+    },
+
+    "tokutei": {
+      "title": "特定技能プログラム",
+      "description": "特定技能ビザによる専門就労プログラム。",
+      "button": "特定技能に応募"
+    }
   }
 }

@@ -24,6 +24,22 @@
     "alumni": "Alumni",
     "partner": "Mitra Jepang",
     "since": "Berdiri Sejak"
+  },
+  "program": {
+    "badge": "PROGRAM KAMI",
+    "title": "Pilih Jalur Karirmu di Jepang",
+    "description": "SO Kaidou Gakuin menyediakan program Magang dan Tokutei Ginou untuk membantu peserta Indonesia meraih peluang kerja dan karir di Jepang.",
+
+    "internship": {
+      "title": "Program Magang Jepang",
+      "description": "Program pelatihan dan penempatan kerja di Jepang selama 3 tahun.",
+      "button": "Daftar Magang"
+    },
+
+    "tokutei": {
+      "title": "Program Tokutei Ginou",
+      "description": "Program kerja profesional di Jepang dengan visa Tokutei Ginou.",
+      "button": "Daftar Tokutei Ginou"
+    }
   }
-  
 }
