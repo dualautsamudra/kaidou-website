@@ -1,3 +1,7 @@
+"use client";
+
+import { useTranslations } from "next-intl";
+
 import {
   Accordion,
   AccordionContent,
@@ -7,19 +11,23 @@ import {
 
 import Container from "@/components/common/Container";
 import SectionTitle from "@/components/common/SectionTitle";
+
 import { faqs } from "@/lib/faq";
 
 export default function FAQSection() {
+  const t = useTranslations("faq");
+
   return (
     <Container
       id="faq"
       className="bg-muted/30 py-24"
     >
       <div className="mx-auto max-w-4xl">
+
         <SectionTitle
-          badge="FAQ"
-          title="Pertanyaan yang Sering Ditanyakan"
-          description="Temukan jawaban dari pertanyaan yang paling sering diajukan oleh calon peserta SO Kaidou Gakuin."
+          badge={t("badge")}
+          title={t("title")}
+          description={t("description")}
         />
 
         <Accordion
@@ -29,19 +37,21 @@ export default function FAQSection() {
         >
           {faqs.map((faq, index) => (
             <AccordionItem
-              key={index}
+              key={faq.key}
               value={`item-${index}`}
             >
               <AccordionTrigger className="text-left">
-                {faq.question}
+                {t(`${faq.key}.question`)}
               </AccordionTrigger>
 
               <AccordionContent className="leading-7 text-muted-foreground">
-                {faq.answer}
+                {t(`${faq.key}.answer`)}
               </AccordionContent>
+
             </AccordionItem>
           ))}
         </Accordion>
+
       </div>
     </Container>
   );
