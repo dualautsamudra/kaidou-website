@@ -19,5 +19,11 @@
     "internship": "Daftar Magang",
 
     "tokutei": "Daftar Tokutei Ginou"
+  },
+  "stats": {
+    "alumni": "Alumni",
+    "partner": "Mitra Jepang",
+    "since": "Berdiri Sejak"
   }
+  
 }

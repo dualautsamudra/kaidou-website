@@ -10,13 +10,13 @@ import { stats } from "@/lib/stats";
 
 export default function HeroSection() {
   const t = useTranslations("hero");
+const tStats = useTranslations("stats");
 
   return (
     <section
       id="home"
       className="relative overflow-hidden"
     >
-      {/* Background */}
       <div className="absolute inset-0">
         <Image
           src="/gallery/hero-section.png"
@@ -76,7 +76,7 @@ export default function HeroSection() {
                   </h3>
 
                   <p className="text-sm text-white/80">
-                    {item.label}
+                    {tStats(item.label)}
                   </p>
                 </div>
               ))}

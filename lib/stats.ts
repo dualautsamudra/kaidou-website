@@ -6,14 +6,14 @@ export interface StatItem {
 export const stats: StatItem[] = [
   {
     value: "500+",
-    label: "Alumni",
+    label: "alumni",
   },
   {
     value: "10+",
-    label: "Mitra Jepang",
+    label: "partner",
   },
   {
     value: "2016",
-    label: "Berdiri Sejak",
+    label: "since",
   },
 ];

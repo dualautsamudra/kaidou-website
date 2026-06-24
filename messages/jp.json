@@ -19,5 +19,10 @@
     "internship": "技能実習応募",
 
     "tokutei": "特定技能応募"
+  },
+  "stats": {
+    "alumni": "卒業生",
+    "partner": "日本企業",
+    "since": "設立"
   }
 }
