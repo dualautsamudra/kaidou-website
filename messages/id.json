@@ -25,5 +25,33 @@
     "partner": "Mitra Jepang",
     "since": "Berdiri Sejak"
   }
+  ,
+"whyKaidou": {
+  "badge": "MENGAPA MEMILIH KAMI",
+
+  "title": "Mengapa LPK SO Kaidou Gakuin?",
+
+  "description": "Kami membantu peserta Indonesia meraih kesempatan berkarir di Jepang melalui pelatihan, pendampingan, dan jaringan perusahaan yang terpercaya.",
+
+  "language": {
+    "title": "Pelatihan Bahasa Jepang",
+    "description": "Pembelajaran bahasa Jepang yang terstruktur untuk menghadapi kehidupan dan pekerjaan di Jepang."
+  },
+
+  "partner": {
+    "title": "10+ Mitra Jepang",
+    "description": "Bekerja sama dengan berbagai perusahaan dan TSK di Jepang sejak tahun 2016."
+  },
+
+  "visa": {
+    "title": "Pendampingan Visa",
+    "description": "Proses administrasi dan keberangkatan didampingi hingga peserta tiba di Jepang."
+  },
+
+  "alumni": {
+    "title": "500+ Alumni",
+    "description": "Ratusan alumni telah berhasil berangkat dan bekerja di Jepang melalui SO Kaidou Gakuin."
+  }
+}
   
 }

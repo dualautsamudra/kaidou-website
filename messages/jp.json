@@ -24,5 +24,32 @@
     "alumni": "卒業生",
     "partner": "日本企業",
     "since": "設立"
+  },
+"whyKaidou": {
+  "badge": "私たちが選ばれる理由",
+
+  "title": "SO Kaidou Gakuinを選ぶ理由",
+
+  "description": "日本で働く夢を実現できるよう、日本語教育、ビザ申請、企業紹介まで一貫してサポートします。",
+
+  "language": {
+    "title": "日本語教育",
+    "description": "日本での生活と仕事に必要な日本語を体系的に学びます。"
+  },
+
+  "partner": {
+    "title": "10社以上の日本企業",
+    "description": "2016年から多くの日本企業・監理団体と提携しています。"
+  },
+
+  "visa": {
+    "title": "ビザ申請サポート",
+    "description": "出国から日本到着まで、手続きを丁寧にサポートします。"
+  },
+
+  "alumni": {
+    "title": "500名以上の卒業生",
+    "description": "多くの卒業生が日本で活躍しています。"
   }
+}
 }

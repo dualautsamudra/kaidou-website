@@ -1,3 +1,7 @@
+"use client";
+
+import {useTranslations} from "next-intl";
+
 import {
   GraduationCap,
   Building2,
@@ -11,41 +15,35 @@ import FadeIn from "@/components/animations/FadeIn";
 
 const features = [
   {
+    key: "language",
     icon: GraduationCap,
-    title: "Pelatihan Bahasa Jepang",
-    description:
-      "Pembelajaran bahasa Jepang yang terstruktur untuk menghadapi kehidupan dan pekerjaan di Jepang.",
   },
   {
+    key: "partner",
     icon: Building2,
-    title: "10+ Mitra Jepang",
-    description:
-      "Bekerja sama dengan berbagai perusahaan dan TSK di Jepang sejak tahun 2016.",
   },
   {
+    key: "visa",
     icon: Plane,
-    title: "Pendampingan Visa",
-    description:
-      "Proses administrasi dan keberangkatan didampingi hingga peserta tiba di Jepang.",
   },
   {
+    key: "alumni",
     icon: Users,
-    title: "500+ Alumni",
-    description:
-      "Ratusan alumni telah berhasil berangkat dan bekerja di Jepang melalui SO Kaidou Gakuin.",
   },
 ];
 
 export default function WhyKaidou() {
+  const t = useTranslations("whyKaidou");
+
   return (
     <Container
       id="why-kaidou"
       className="py-24"
     >
       <SectionTitle
-        badge="MENGAPA MEMILIH KAMI"
-        title="Mengapa LPK SO Kaidou Gakuin?"
-        description="Kami membantu peserta Indonesia meraih kesempatan berkarir di Jepang melalui pelatihan, pendampingan, dan jaringan perusahaan yang terpercaya."
+        badge={t("badge")}
+        title={t("title")}
+        description={t("description")}
       />
 
       <div className="grid gap-6 md:grid-cols-2 lg:grid-cols-4">
@@ -53,19 +51,21 @@ export default function WhyKaidou() {
           const Icon = feature.icon;
 
           return (
-            <FadeIn key={feature.title}>
+            <FadeIn key={feature.key}>
               <div className="rounded-2xl border bg-background p-8 transition-all duration-300 hover:-translate-y-2 hover:shadow-xl">
+
                 <div className="mb-5 flex h-14 w-14 items-center justify-center rounded-xl bg-red-50">
                   <Icon className="h-7 w-7 text-red-600" />
                 </div>
 
                 <h3 className="mb-3 text-xl font-semibold">
-                  {feature.title}
+                  {t(`${feature.key}.title`)}
                 </h3>
 
                 <p className="text-sm leading-relaxed text-muted-foreground">
-                  {feature.description}
+                  {t(`${feature.key}.description`)}
                 </p>
+
               </div>
             </FadeIn>
           );
