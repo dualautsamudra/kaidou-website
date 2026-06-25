@@ -126,5 +126,23 @@
       "question": "Berapa lama proses keberangkatan?",
       "answer": "Waktu keberangkatan bergantung pada proses seleksi perusahaan dan pengurusan dokumen."
     }
+  },
+  "contact": {
+    "badge": "HUBUNGI KAMI",
+    "title": "Siap Memulai Karir di Jepang?",
+    "description": "Tim SO Kaidou Gakuin siap membantu Anda mendapatkan informasi mengenai Program Magang maupun Tokutei Ginou.",
+
+    "address": "Alamat",
+    "phone": "Telepon / WhatsApp",
+    "email": "Email",
+    "hours": "Jam Operasional",
+
+    "weekday": "Senin - Jumat : 08.00 - 17.00",
+    "weekend": "Sabtu - Minggu : Libur",
+
+    "magangButton": "Chat WhatsApp Magang",
+    "tokuteiButton": "Chat WhatsApp Tokutei Ginou",
+
+    "mapsButton": "Buka di Google Maps"
   }
 }

@@ -126,5 +126,23 @@
       "question": "出国までどのくらいかかりますか？",
       "answer": "企業の選考や書類手続きの進行状況によって異なります。"
     }
+  },
+  "contact": {
+    "badge": "お問い合わせ",
+    "title": "日本でのキャリアを始めませんか？",
+    "description": "技能実習・特定技能に関するご相談はSO Kaidou Gakuinまでお気軽にお問い合わせください。",
+
+    "address": "住所",
+    "phone": "電話・WhatsApp",
+    "email": "メール",
+    "hours": "営業時間",
+
+    "weekday": "月曜日〜金曜日：08:00〜17:00",
+    "weekend": "土日：休業",
+
+    "magangButton": "技能実習について相談",
+    "tokuteiButton": "特定技能について相談",
+
+    "mapsButton": "Googleマップで見る"
   }
 }
