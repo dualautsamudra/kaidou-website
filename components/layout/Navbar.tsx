@@ -1,131 +1,83 @@
 "use client";
 
 import Image from "next/image";
-import { Menu } from "lucide-react";
+import Link from "next/link";
+import { Menu, X } from "lucide-react";
+import { useState } from "react";
 import { useTranslations } from "next-intl";
-import LanguageToggle from "../LanguageToggle";
-import ThemeToggle from "../ThemeToggle";
-import Container from "@/components/common/Container";
-import { navigation } from "@/lib/navigation";
 
-import {
-  Sheet,
-  SheetContent,
-  SheetTrigger,
-} from "@/components/ui/sheet";
+import Container from "@/components/common/Container";
+import ThemeToggle from "@/components/ThemeToggle";
+import LanguageToggle from "@/components/LanguageToggle";
+
+import { navigation } from "@/lib/navigation";
 
 export default function Navbar() {
   const t = useTranslations("navbar");
 
+  const [open, setOpen] = useState(false);
+
   return (
-    <nav
-      className="
-        sticky
-        top-0
-        z-50
-        border-b
-        border-border
-        bg-background/90
-        backdrop-blur-xl
-        shadow-sm
-        supports-[backdrop-filter]:bg-background/70
-      "
-    >
+    <header className="sticky top-0 z-50 border-b border-border bg-background/80 backdrop-blur-xl">
       <Container className="flex h-20 items-center justify-between">
-        {/* Logo */}
-        <a
-          href="#home"
-          className="flex items-center"
-        >
+        <Link href="#home" className="flex items-center">
           <Image
             src="/gallery/logo-kaidou.png"
             alt="SO Kaidou Gakuin"
             width={180}
-            height={90}
+            height={80}
             priority
-            className="h-14 w-auto object-contain"
+            className="h-14 w-auto"
           />
-        </a>
+        </Link>
 
-        {/* Desktop Navigation */}
-        <div className="hidden items-center gap-8 md:flex">
+        <nav className="hidden items-center gap-8 md:flex">
           {navigation.map((item) => (
             <a
               key={item.key}
               href={item.href}
-              className="
-                text-sm
-                font-medium
-                text-foreground
-                transition-colors
-                duration-300
-                hover:text-red-600
-              "
+              className="text-sm font-medium transition-colors hover:text-red-600"
             >
               {t(item.key)}
             </a>
           ))}
-        </div>
+        </nav>
 
-        {/* Desktop Actions */}
-        <div className="hidden items-center gap-4 md:flex">
-<LanguageToggle />
-
+        <div className="hidden items-center gap-3 md:flex">
+          <LanguageToggle />
           <ThemeToggle />
         </div>
 
-        {/* Mobile */}
-        <div className="md:hidden">
-          <Sheet>
-            <SheetTrigger
-              className="
-                inline-flex
-                h-10
-                w-10
-                items-center
-                justify-center
-                rounded-lg
-                border
-                border-border
-                bg-background
-                transition
-                hover:bg-muted
-              "
-            >
-              <Menu className="h-5 w-5" />
-            </SheetTrigger>
-
-            <SheetContent
-              side="right"
-              className="bg-background text-foreground"
-            >
-              <div className="mt-10 flex flex-col gap-6">
-                {navigation.map((item) => (
-                  <a
-                    key={item.key}
-                    href={item.href}
-                    className="
-                      text-base
-                      font-medium
-                      text-foreground
-                      transition-colors
-                      hover:text-red-600
-                    "
-                  >
-                    {t(item.key)}
-                  </a>
-                ))}
-
-                <div className="border-t border-border pt-6">
-<LanguageToggle />
-
-                  <ThemeToggle />
-                </div>
-              </div>
-            </SheetContent>
-          </Sheet>
-        </div>
+        <button
+          onClick={() => setOpen(!open)}
+          className="rounded-lg border p-2 md:hidden"
+          aria-label="Toggle Menu"
+        >
+          {open ? <X className="h-5 w-5" /> : <Menu className="h-5 w-5" />}
+        </button>
       </Container>
-    </nav>
+
+      {open && (
+        <div className="border-t bg-background md:hidden">
+          <Container className="flex flex-col gap-6 py-6">
+            {navigation.map((item) => (
+              <a
+                key={item.key}
+                href={item.href}
+                onClick={() => setOpen(false)}
+                className="font-medium transition hover:text-red-600"
+              >
+                {t(item.key)}
+              </a>
+            ))}
+
+            <div className="flex items-center gap-3 border-t pt-5">
+              <LanguageToggle />
+              <ThemeToggle />
+            </div>
+          </Container>
+        </div>
+      )}
+    </header>
   );
 }

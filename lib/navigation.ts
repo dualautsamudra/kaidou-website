@@ -4,7 +4,7 @@ export const navigation = [
     href: "#home",
   },
   {
-    key: "program", 
+    key: "program",
     href: "#program",
   },
   {
