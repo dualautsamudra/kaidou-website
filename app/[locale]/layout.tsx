@@ -78,14 +78,14 @@ alternates: {
     description:
       "Program Magang Jepang dan Tokutei Ginou terpercaya sejak 2016.",
 
-    images: [
-      {
-        url: "/gallery/logo.svg",
-        width: 512,
-        height: 512,
-        alt: "LPK SO Kaidou Gakuin",
-      },
-    ],
+images: [
+  {
+    url: "/og-image.png",
+    width: 1200,
+    height: 630,
+    alt: "LPK SO Kaidou Gakuin",
+  },
+],
   },
 
   twitter: {
@@ -96,7 +96,7 @@ alternates: {
     description:
       "Program Magang Jepang dan Tokutei Ginou terpercaya.",
 
-    images: ["/gallery/logo.svg"],
+    images: ["/og-image.png"],
   },
 
   icons: {
