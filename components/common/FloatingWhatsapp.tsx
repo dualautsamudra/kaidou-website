@@ -1,4 +1,7 @@
+"use client";
+
 import { MessageCircle } from "lucide-react";
+import { useTranslations } from "next-intl";
 
 type FloatingWhatsappProps = {
   whatsapp: string;
@@ -9,6 +12,8 @@ export default function FloatingWhatsapp({
   whatsapp,
   message,
 }: FloatingWhatsappProps) {
+  const t = useTranslations("contact");
+
   const whatsappUrl = `https://wa.me/${whatsapp}?text=${encodeURIComponent(
     message
   )}`;
@@ -18,7 +23,7 @@ export default function FloatingWhatsapp({
       href={whatsappUrl}
       target="_blank"
       rel="noopener noreferrer"
-      aria-label="Chat WhatsApp"
+      aria-label={t("magangButton")}
       className="
         fixed
         bottom-6
@@ -37,6 +42,9 @@ export default function FloatingWhatsapp({
         duration-300
         hover:scale-110
         hover:shadow-2xl
+        focus:outline-none
+        focus:ring-4
+        focus:ring-green-400/40
       "
     >
       <MessageCircle className="h-8 w-8" />
