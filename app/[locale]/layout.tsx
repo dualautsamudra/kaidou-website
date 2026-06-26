@@ -22,8 +22,88 @@ const playfair = Playfair_Display({
 });
 
 export const metadata: Metadata = {
-  title: "LPK SO Kaidou Gakuin",
-  description: "LPK SO Kaidou Gakuin",
+  metadataBase: new URL("https://kaidou.co.id"),
+
+  title: {
+    default: "LPK SO Kaidou Gakuin",
+    template: "%s | LPK SO Kaidou Gakuin",
+  },
+
+  description:
+    "LPK SO Kaidou Gakuin merupakan Lembaga Pelatihan Kerja yang membantu generasi Indonesia bekerja di Jepang melalui Program Magang dan Tokutei Ginou.",
+
+  keywords: [
+    "LPK Jepang",
+    "LPK Bekasi",
+    "Magang Jepang",
+    "Tokutei Ginou",
+    "SSW Jepang",
+    "Kerja Jepang",
+    "LPK SO Kaidou Gakuin",
+    "Belajar Bahasa Jepang",
+  ],
+
+  authors: [
+    {
+      name: "LPK SO Kaidou Gakuin",
+    },
+  ],
+
+  creator: "LPK SO Kaidou Gakuin",
+
+  publisher: "LPK SO Kaidou Gakuin",
+
+  robots: {
+    index: true,
+    follow: true,
+  },
+
+alternates: {
+  canonical: "https://kaidou.co.id",
+  languages: {
+    "id-ID": "https://kaidou.co.id/id",
+    "ja-JP": "https://kaidou.co.id/jp",
+  },
+},
+
+  openGraph: {
+    type: "website",
+    locale: "id_ID",
+    url: "https://kaidou.co.id",
+
+    siteName: "LPK SO Kaidou Gakuin",
+
+    title: "LPK SO Kaidou Gakuin",
+
+    description:
+      "Program Magang Jepang dan Tokutei Ginou terpercaya sejak 2016.",
+
+    images: [
+      {
+        url: "/gallery/logo.svg",
+        width: 512,
+        height: 512,
+        alt: "LPK SO Kaidou Gakuin",
+      },
+    ],
+  },
+
+  twitter: {
+    card: "summary_large_image",
+
+    title: "LPK SO Kaidou Gakuin",
+
+    description:
+      "Program Magang Jepang dan Tokutei Ginou terpercaya.",
+
+    images: ["/gallery/logo.svg"],
+  },
+
+  icons: {
+    icon: "/favicon.ico",
+    shortcut: "/favicon.ico",
+    apple: "/favicon.ico",
+  },
 };
 
 export default async function LocaleLayout({
@@ -32,17 +112,25 @@ export default async function LocaleLayout({
   children: React.ReactNode;
 }>) {
   const locale = await getLocale();
+
   const messages = await getMessages();
 
   return (
     <html
       lang={locale}
       suppressHydrationWarning
-      className={cn("h-full antialiased", poppins.variable, playfair.variable)}
+      className={cn(
+        "h-full antialiased",
+        poppins.variable,
+        playfair.variable
+      )}
     >
       <body className="min-h-screen bg-background text-foreground transition-colors duration-300">
         <ThemeProvider>
-          <NextIntlClientProvider locale={locale} messages={messages}>
+          <NextIntlClientProvider
+            locale={locale}
+            messages={messages}
+          >
             {children}
           </NextIntlClientProvider>
         </ThemeProvider>
