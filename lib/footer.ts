@@ -1,51 +1,24 @@
-export const footer = {
-  description:
-    "LPK SO Kaidou Gakuin membantu generasi Indonesia meraih kesempatan magang dan bekerja di Jepang melalui Program Magang dan Tokutei Ginou.",
+export interface FooterMenu {
+  href: string;
+  key: "home" | "program" | "gallery" | "about" | "faq" | "contact";
+}
 
-  menus: [
-    {
-      name: "Home",
-      href: "#home",
-    },
-    {
-      name: "Program",
-      href: "#program",
-    },
-    {
-      name: "Gallery",
-      href: "#gallery",
-    },
-    {
-      name: "About",
-      href: "#about",
-    },
-    {
-      name: "FAQ",
-      href: "#faq",
-    },
-    {
-      name: "Contact",
-      href: "#contact",
-    },
-  ],
+export interface FooterProgram {
+  key: "internship" | "tokutei" | "language" | "interview";
+}
 
-  programs: [
-    "Program Magang",
-    "Tokutei Ginou",
-  ],
+export const footerMenus: FooterMenu[] = [
+  { key: "home", href: "#home" },
+  { key: "program", href: "#program" },
+  { key: "gallery", href: "#gallery" },
+  { key: "about", href: "#about" },
+  { key: "faq", href: "#faq" },
+  { key: "contact", href: "#contact" },
+];
 
-  socials: [
-    {
-      name: "Instagram",
-      href: "https://instagram.com/",
-    },
-    {
-      name: "Facebook",
-      href: "https://facebook.com/",
-    },
-    {
-      name: "TikTok",
-      href: "https://tiktok.com/",
-    },
-  ],
-};
+export const footerPrograms: FooterProgram[] = [
+  { key: "internship" },
+  { key: "tokutei" },
+  { key: "language" },
+  { key: "interview" },
+];

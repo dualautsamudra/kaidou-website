@@ -144,5 +144,23 @@
     "tokuteiButton": "特定技能について相談",
 
     "mapsButton": "Googleマップで見る"
+  },
+  "footer": {
+    "description": "SO Kaidou Gakuinは、技能実習・特定技能プログラムを通じてインドネシア人材の日本就労を支援しています。",
+
+    "menu": "メニュー",
+
+    "program": "プログラム",
+
+    "contact": "お問い合わせ",
+
+    "copyright": "All Rights Reserved.",
+
+    "programs": {
+      "internship": "技能実習プログラム",
+      "tokutei": "特定技能プログラム",
+      "language": "日本語教育",
+      "interview": "面接対策"
+    }
   }
 }

@@ -144,5 +144,23 @@
     "tokuteiButton": "Chat WhatsApp Tokutei Ginou",
 
     "mapsButton": "Buka di Google Maps"
+  },
+  "footer": {
+    "description": "LPK SO Kaidou Gakuin membantu generasi Indonesia meraih kesempatan magang dan bekerja di Jepang melalui Program Magang dan Tokutei Ginou.",
+
+    "menu": "Menu",
+
+    "program": "Program",
+
+    "contact": "Kontak",
+
+    "copyright": "Seluruh Hak Cipta Dilindungi.",
+
+    "programs": {
+      "internship": "Program Magang Jepang",
+      "tokutei": "Program Tokutei Ginou",
+      "language": "Pelatihan Bahasa Jepang",
+      "interview": "Persiapan Mensetsu"
+    }
   }
 }
