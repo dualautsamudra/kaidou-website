@@ -24,6 +24,8 @@ export default function AboutSection() {
               alt="About SO Kaidou Gakuin"
               width={700}
               height={800}
+              quality={90}
+              sizes="(max-width:1024px)100vw,50vw"
               className="h-full w-full object-cover"
             />
           </div>

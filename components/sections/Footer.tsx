@@ -24,6 +24,8 @@ export default function Footer() {
               alt="SO Kaidou Gakuin"
               width={170}
               height={70}
+              quality={100}
+              loading="lazy"
               className="mb-5 h-auto w-auto"
             />
 

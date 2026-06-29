@@ -91,7 +91,7 @@ images: [
   twitter: {
     card: "summary_large_image",
 
-    title: "LPK SO Kaidou Gakuin",
+    title: "LPK SO Kaidou Gakuin",  
 
     description:
       "Program Magang Jepang dan Tokutei Ginou terpercaya.",

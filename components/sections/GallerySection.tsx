@@ -32,6 +32,7 @@ export default function GallerySection() {
                   src={item.image}
                   alt={t(`${item.key}.title`)}
                   fill
+                  quality={85}
                   sizes="(max-width:768px)100vw,(max-width:1024px)50vw,25vw"
                   className="object-cover transition-transform duration-500 hover:scale-110"
                 />
