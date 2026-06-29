@@ -10,12 +10,12 @@ import FadeIn from "@/components/animations/FadeIn";
 const programs = [
   {
     key: "internship",
-    image: "/gallery/magang-1.jpeg",
+    image: "/gallery/magang-1.webp",
     formUrl: "https://forms.gle/RniY8iiTrmmWkh9z7",
   },
   {
     key: "tokutei",
-    image: "/gallery/tg.jpeg",
+    image: "/gallery/tg.webp",
     formUrl: "https://forms.gle/xw2cRwtvcjyj86Bh7",
   },
 ];

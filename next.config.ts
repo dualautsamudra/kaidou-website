@@ -3,6 +3,12 @@ import createNextIntlPlugin from "next-intl/plugin";
 
 const withNextIntl = createNextIntlPlugin("./i18n/request.ts");
 
-const nextConfig: NextConfig = {};
+const nextConfig: NextConfig = {
+  images: {
+    formats: ["image/avif", "image/webp"],
 
-export default withNextIntl(nextConfig);
+    qualities: [70, 75, 85, 90, 100],
+  },
+};
+
+export default withNextIntl(nextConfig);    
