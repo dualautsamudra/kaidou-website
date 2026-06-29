@@ -20,7 +20,7 @@ export default function AboutSection() {
         <FadeIn>
           <div className="relative overflow-hidden rounded-3xl shadow-xl">
             <Image
-              src="/gallery/about.jpeg"
+              src="/gallery/about.webp"
               alt="About SO Kaidou Gakuin"
               width={700}
               height={800}

@@ -80,7 +80,7 @@ alternates: {
 
 images: [
   {
-    url: "/og-image.png",
+    url: "/og-image.webp",
     width: 1200,
     height: 630,
     alt: "LPK SO Kaidou Gakuin",
@@ -96,7 +96,7 @@ images: [
     description:
       "Program Magang Jepang dan Tokutei Ginou terpercaya.",
 
-    images: ["/og-image.png"],
+    images: ["/og-image.webp"],
   },
 
   icons: {

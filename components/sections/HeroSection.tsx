@@ -19,7 +19,7 @@ const tStats = useTranslations("stats");
     >
       <div className="absolute inset-0">
         <Image
-          src="/gallery/hero-section.png"
+          src="/gallery/hero-section.webp"
           alt="LPK Kaidou"
           fill
           priority
