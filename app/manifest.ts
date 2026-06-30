@@ -3,11 +3,9 @@ import type { MetadataRoute } from "next";
 export default function manifest(): MetadataRoute.Manifest {
   return {
     name: "LPK SO Kaidou Gakuin",
-
-    short_name: "Kaidou",
-
+    short_name: "SO Kaidou",
     description:
-      "LPK SO Kaidou Gakuin membantu generasi Indonesia bekerja di Jepang melalui Program Magang dan Tokutei Ginou.",
+      "LPK SO Kaidou Gakuin - Program Magang Jepang & Tokutei Ginou",
 
     start_url: "/",
 
@@ -17,17 +15,23 @@ export default function manifest(): MetadataRoute.Manifest {
 
     theme_color: "#dc2626",
 
+    lang: "id",
+
     icons: [
       {
         src: "/favicon.ico",
         sizes: "any",
         type: "image/x-icon",
       },
-
       {
-        src: "/gallery/logo.svg",
+        src: "/icon-192.png",
+        sizes: "192x192",
+        type: "image/png",
+      },
+      {
+        src: "/icon-512.png",
         sizes: "512x512",
-        type: "image/svg+xml",
+        type: "image/png",
       },
     ],
   };

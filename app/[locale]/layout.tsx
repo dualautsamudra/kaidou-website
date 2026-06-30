@@ -27,6 +27,16 @@ const playfair = Playfair_Display({
 
 export const metadata: Metadata = {
   metadataBase: new URL("https://kaidou.co.id"),
+  themeColor:[
+ {
+   media:"(prefers-color-scheme: light)",
+   color:"#ffffff"
+ },
+ {
+   media:"(prefers-color-scheme: dark)",
+   color:"#09090b"
+ }
+],
 
   title: {
     default: "LPK SO Kaidou Gakuin",
@@ -69,10 +79,25 @@ alternates: {
     "ja-JP": "https://kaidou.co.id/jp",
   },
 },
+applicationName:"LPK SO Kaidou Gakuin",
+
+category:"education",
+
+referrer:"origin-when-cross-origin",
+
+formatDetection:{
+ telephone:false,
+ email:false,
+ address:false,
+},
+verification:{
+ google:"xxxxxxxx"
+},
 
   openGraph: {
     type: "website",
     locale: "id_ID",
+     alternateLocale:["ja_JP"],
     url: "https://kaidou.co.id",
 
     siteName: "LPK SO Kaidou Gakuin",
@@ -101,6 +126,9 @@ images: [
       "Program Magang Jepang dan Tokutei Ginou terpercaya.",
 
     images: ["/og-image.webp"],
+    creator:"@kaidou",
+
+site:"@kaidou",
   },
 
   icons: {

@@ -24,6 +24,13 @@ export default function Home() {
     logo: "https://kaidou.co.id/gallery/logo.svg",
 
     email: contact.email,
+    foundingDate:"2016",
+
+areaServed:"Indonesia",
+
+priceRange:"$$",
+
+image:"https://kaidou.co.id/og-image.webp",
 
     telephone: contact.whatsapp,
 
