@@ -1,4 +1,4 @@
-import type { Metadata } from "next";
+import type { Metadata, Viewport } from "next";
 import { Poppins, Playfair_Display } from "next/font/google";
 
 import { ThemeProvider } from "@/components/ThemeProvider";
@@ -27,16 +27,6 @@ const playfair = Playfair_Display({
 
 export const metadata: Metadata = {
   metadataBase: new URL("https://kaidou.co.id"),
-  themeColor:[
- {
-   media:"(prefers-color-scheme: light)",
-   color:"#ffffff"
- },
- {
-   media:"(prefers-color-scheme: dark)",
-   color:"#09090b"
- }
-],
 
   title: {
     default: "LPK SO Kaidou Gakuin",
@@ -72,32 +62,34 @@ export const metadata: Metadata = {
     follow: true,
   },
 
-alternates: {
-  canonical: "https://kaidou.co.id",
-  languages: {
-    "id-ID": "https://kaidou.co.id/id",
-    "ja-JP": "https://kaidou.co.id/jp",
+  alternates: {
+    canonical: "https://kaidou.co.id",
+    languages: {
+      "id-ID": "https://kaidou.co.id/id",
+      "ja-JP": "https://kaidou.co.id/jp",
+    },
   },
-},
-applicationName:"LPK SO Kaidou Gakuin",
 
-category:"education",
+  applicationName: "LPK SO Kaidou Gakuin",
 
-referrer:"origin-when-cross-origin",
+  category: "education",
 
-formatDetection:{
- telephone:false,
- email:false,
- address:false,
-},
-verification:{
- google:"xxxxxxxx"
-},
+  referrer: "origin-when-cross-origin",
+
+  formatDetection: {
+    telephone: false,
+    email: false,
+    address: false,
+  },
+
+  verification: {
+    google: "xxxxxxxx",
+  },
 
   openGraph: {
     type: "website",
     locale: "id_ID",
-     alternateLocale:["ja_JP"],
+    alternateLocale: ["ja_JP"],
     url: "https://kaidou.co.id",
 
     siteName: "LPK SO Kaidou Gakuin",
@@ -107,28 +99,29 @@ verification:{
     description:
       "Program Magang Jepang dan Tokutei Ginou terpercaya sejak 2016.",
 
-images: [
-  {
-    url: "/og-image.webp",
-    width: 1200,
-    height: 630,
-    alt: "LPK SO Kaidou Gakuin",
-  },
-],
+    images: [
+      {
+        url: "/og-image.webp",
+        width: 1200,
+        height: 630,
+        alt: "LPK SO Kaidou Gakuin",
+      },
+    ],
   },
 
   twitter: {
     card: "summary_large_image",
 
-    title: "LPK SO Kaidou Gakuin",  
+    title: "LPK SO Kaidou Gakuin",
 
     description:
       "Program Magang Jepang dan Tokutei Ginou terpercaya.",
 
     images: ["/og-image.webp"],
-    creator:"@kaidou",
 
-site:"@kaidou",
+    creator: "@kaidou",
+
+    site: "@kaidou",
   },
 
   icons: {
@@ -136,6 +129,19 @@ site:"@kaidou",
     shortcut: "/favicon.ico",
     apple: "/favicon.ico",
   },
+};
+
+export const viewport: Viewport = {
+  themeColor: [
+    {
+      media: "(prefers-color-scheme: light)",
+      color: "#ffffff",
+    },
+    {
+      media: "(prefers-color-scheme: dark)",
+      color: "#09090b",
+    },
+  ],
 };
 
 export default async function LocaleLayout({
