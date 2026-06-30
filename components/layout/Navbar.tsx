@@ -27,7 +27,7 @@ export default function Navbar() {
             width={180}
             height={80}
             priority
-            quality={100}
+            quality={75}
             className="h-14 w-auto"
           />
         </Link>
