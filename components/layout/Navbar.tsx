@@ -5,12 +5,26 @@ import Link from "next/link";
 import { Menu, X } from "lucide-react";
 import { useState } from "react";
 import { useTranslations } from "next-intl";
+import dynamic from "next/dynamic";
 
 import Container from "@/components/common/Container";
-import ThemeToggle from "@/components/ThemeToggle";
-import LanguageToggle from "@/components/LanguageToggle";
+
 
 import { navigation } from "@/lib/navigation";
+
+const ThemeToggle = dynamic(
+  () => import("@/components/ThemeToggle"),
+  {
+    ssr: false,
+  }
+);
+
+const LanguageToggle = dynamic(
+  () => import("@/components/LanguageToggle"),
+  {
+    ssr: false,
+  }
+);
 
 export default function Navbar() {
   const t = useTranslations("navbar");

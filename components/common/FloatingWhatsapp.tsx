@@ -1,18 +1,16 @@
-"use client";
-
 import { MessageCircle } from "lucide-react";
-import { useTranslations } from "next-intl";
+import { getTranslations } from "next-intl/server";
 
 type FloatingWhatsappProps = {
   whatsapp: string;
   message: string;
 };
 
-export default function FloatingWhatsapp({
+export default async function FloatingWhatsapp({
   whatsapp,
   message,
 }: FloatingWhatsappProps) {
-  const t = useTranslations("contact");
+  const t = await getTranslations("contact");
 
   const whatsappUrl = `https://wa.me/${whatsapp}?text=${encodeURIComponent(
     message
