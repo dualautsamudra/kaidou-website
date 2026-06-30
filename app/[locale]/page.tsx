@@ -48,6 +48,7 @@ export default function Home() {
 
       <Navbar />
 
+    <main id="main-content">
       <HeroSection />
 
       <WhyKaidou />
@@ -66,7 +67,7 @@ export default function Home() {
         whatsapp={contact.whatsapp}
         message={contact.message}
       />
-
+</main>
       <Footer />
     </>
   );
