@@ -9,7 +9,6 @@ import dynamic from "next/dynamic";
 
 import Container from "@/components/common/Container";
 
-
 import { navigation } from "@/lib/navigation";
 
 const ThemeToggle = dynamic(
@@ -34,7 +33,10 @@ export default function Navbar() {
   return (
     <header className="sticky top-0 z-50 border-b border-border bg-background/80 backdrop-blur-xl">
       <Container className="flex h-20 items-center justify-between">
-        <Link href="#home" className="flex items-center">
+        <Link
+          href="#home"
+          className="flex items-center"
+        >
           <Image
             src="/gallery/logo-kaidou.png"
             alt="SO Kaidou Gakuin"
@@ -46,11 +48,19 @@ export default function Navbar() {
           />
         </Link>
 
-        <nav className="hidden items-center gap-8 md:flex">
+        <nav
+          aria-label="Primary navigation"
+          className="hidden items-center gap-8 md:flex"
+        >
           {navigation.map((item) => (
             <a
               key={item.key}
               href={item.href}
+              aria-current={
+                item.href === "#home"
+                  ? "page"
+                  : undefined
+              }
               className="text-sm font-medium transition-colors hover:text-red-600"
             >
               {t(item.key)}
@@ -66,20 +76,42 @@ export default function Navbar() {
         <button
           onClick={() => setOpen(!open)}
           className="rounded-lg border p-2 md:hidden"
-          aria-label="Toggle Menu"
+          aria-label="Toggle navigation menu"
+          aria-expanded={open}
+          aria-controls="mobile-navigation"
         >
-          {open ? <X className="h-5 w-5" /> : <Menu className="h-5 w-5" />}
+          {open ? (
+            <X
+              aria-hidden="true"
+              className="h-5 w-5"
+            />
+          ) : (
+            <Menu
+              aria-hidden="true"
+              className="h-5 w-5"
+            />
+          )}
         </button>
       </Container>
 
       {open && (
-        <div className="border-t bg-background md:hidden">
+        <div
+          id="mobile-navigation"
+          className="border-t bg-background md:hidden"
+          role="navigation"
+          aria-label="Mobile navigation"
+        >
           <Container className="flex flex-col gap-6 py-6">
             {navigation.map((item) => (
               <a
                 key={item.key}
                 href={item.href}
                 onClick={() => setOpen(false)}
+                aria-current={
+                  item.href === "#home"
+                    ? "page"
+                    : undefined
+                }
                 className="font-medium transition hover:text-red-600"
               >
                 {t(item.key)}

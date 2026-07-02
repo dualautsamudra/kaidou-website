@@ -1,6 +1,11 @@
 "use client";
 
-import { LazyMotion, domAnimation, m } from "motion/react";
+import {
+  LazyMotion,
+  domAnimation,
+  m,
+  useReducedMotion,
+} from "motion/react";
 import type { ReactNode } from "react";
 
 interface FadeInProps {
@@ -12,17 +17,27 @@ export default function FadeIn({
   children,
   delay = 0,
 }: FadeInProps) {
+  const prefersReducedMotion = useReducedMotion();
+
   return (
     <LazyMotion features={domAnimation}>
       <m.div
-        initial={{
-          opacity: 0,
-          y: 40,
-        }}
-        whileInView={{
-          opacity: 1,
-          y: 0,
-        }}
+        initial={
+          prefersReducedMotion
+            ? false
+            : {
+                opacity: 0,
+                y: 40,
+              }
+        }
+        whileInView={
+          prefersReducedMotion
+            ? undefined
+            : {
+                opacity: 1,
+                y: 0,
+              }
+        }
         viewport={{
           once: true,
           amount: 0.2,
