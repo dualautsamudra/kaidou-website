@@ -163,38 +163,38 @@ export default async function LocaleLayout({
         playfair.variable
       )}
     >
-<body className="min-h-screen bg-background text-foreground transition-colors duration-300">
-  <a
-    href="#main-content"
-    className="
-      sr-only
-      focus:not-sr-only
-      focus:absolute
-      focus:left-4
-      focus:top-4
-      focus:z-[999]
-      focus:rounded-lg
-      focus:bg-red-600
-      focus:px-4
-      focus:py-2
-      focus:text-white
-      focus:outline-none
-      focus:ring-2
-      focus:ring-offset-2
-    "
-  >
-    Skip to main content
-  </a>
+      <body className="min-h-screen bg-background text-foreground transition-colors duration-300">
+        <a
+          href="#main-content"
+          className="
+            sr-only
+            focus:not-sr-only
+            focus:absolute
+            focus:left-4
+            focus:top-4
+            focus:z-[999]
+            focus:rounded-lg
+            focus:bg-red-600
+            focus:px-4
+            focus:py-2
+            focus:text-white
+            focus:outline-none
+            focus:ring-2
+            focus:ring-offset-2
+          "
+        >
+          Skip to main content
+        </a>
 
-  <ThemeProvider>
-    <NextIntlClientProvider
-      locale={locale}
-      messages={messages}
-    >
-      {children}
-    </NextIntlClientProvider>
-  </ThemeProvider>
-</body>
+        <ThemeProvider>
+          <NextIntlClientProvider
+            locale={locale}
+            messages={messages}
+          >
+            {children}
+          </NextIntlClientProvider>
+        </ThemeProvider>
+      </body>
     </html>
   );
 }

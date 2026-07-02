@@ -6,6 +6,7 @@ import {
   m,
   useReducedMotion,
 } from "motion/react";
+
 import type { ReactNode } from "react";
 
 interface FadeInProps {
@@ -42,10 +43,16 @@ export default function FadeIn({
           once: true,
           amount: 0.2,
         }}
-        transition={{
-          duration: 0.6,
-          delay,
-        }}
+        transition={
+          prefersReducedMotion
+            ? {
+                duration: 0,
+              }
+            : {
+                duration: 0.6,
+                delay,
+              }
+        }
       >
         {children}
       </m.div>

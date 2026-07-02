@@ -48,26 +48,27 @@ export default function Home() {
 
       <Navbar />
 
-    <main id="main-content">
-      <HeroSection />
+      <main id="main-content">
+        <HeroSection />
 
-      <WhyKaidou />
+        <WhyKaidou />
 
-      <ProgramSection />
+        <ProgramSection />
 
-      <GallerySection />
+        <GallerySection />
 
-      <AboutSection />
+        <AboutSection />
 
-      <FAQSection />
+        <FAQSection />
 
-      <ContactSection />
+        <ContactSection />
 
-      <FloatingWhatsapp
-        whatsapp={contact.whatsapp}
-        message={contact.message}
-      />
-</main>
+        <FloatingWhatsapp
+          whatsapp={contact.whatsapp}
+          message={contact.message}
+        />
+      </main>
+
       <Footer />
     </>
   );
