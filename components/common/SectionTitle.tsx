@@ -3,6 +3,7 @@ interface SectionTitleProps {
   title: string;
   description?: string;
   align?: "left" | "center";
+  id?: string;
 }
 
 export default function SectionTitle({
@@ -10,6 +11,7 @@ export default function SectionTitle({
   title,
   description,
   align = "center",
+  id,
 }: SectionTitleProps) {
   return (
     <div
@@ -23,7 +25,10 @@ export default function SectionTitle({
         </p>
       )}
 
-      <h2 className="font-heading text-4xl font-bold md:text-5xl">
+      <h2
+        id={id}
+        className="font-heading text-4xl font-bold md:text-5xl"
+      >
         {title}
       </h2>
 

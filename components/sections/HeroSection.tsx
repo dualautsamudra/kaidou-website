@@ -10,17 +10,19 @@ import { stats } from "@/lib/stats";
 
 export default function HeroSection() {
   const t = useTranslations("hero");
-const tStats = useTranslations("stats");
+  const tStats = useTranslations("stats");
 
   return (
     <section
       id="home"
+      aria-labelledby="hero-title"
       className="relative overflow-hidden"
     >
-      <div className="absolute inset-0">
+      {/* Background */}
+      <div className="absolute inset-0" aria-hidden="true">
         <Image
           src="/gallery/hero-section.webp"
-          alt="LPK Kaidou"
+          alt=""
           fill
           priority
           quality={90}
@@ -34,12 +36,14 @@ const tStats = useTranslations("stats");
       <Container className="relative flex min-h-[92vh] items-center">
         <FadeIn>
           <div className="max-w-3xl text-white">
-
-            <span className="mb-6 inline-flex items-center rounded-full border border-white/20 bg-white/10 dark:bg-white/5 px-5 py-2 text-sm font-medium backdrop-blur">
+            <p className="mb-6 inline-flex items-center rounded-full border border-white/20 bg-white/10 px-5 py-2 text-sm font-medium backdrop-blur dark:bg-white/5">
               {t("badge")}
-            </span>
+            </p>
 
-            <h1 className="mb-6 font-heading text-3xl font-bold leading-tight md:text-5xl">
+            <h1
+              id="hero-title"
+              className="mb-6 font-heading text-3xl font-bold leading-tight md:text-5xl"
+            >
               {t("title")}
             </h1>
 
@@ -47,12 +51,30 @@ const tStats = useTranslations("stats");
               {t("description")}
             </p>
 
-            <div className="flex flex-col gap-4 sm:flex-row">
+            <div
+              className="flex flex-col gap-4 sm:flex-row"
+              aria-label="Program pilihan"
+            >
               <a
                 href="https://forms.gle/RniY8iiTrmmWkh9z7"
                 target="_blank"
                 rel="noopener noreferrer"
-                className="rounded-lg bg-red-600 px-6 py-3 text-center font-semibold transition hover:bg-red-700"
+                aria-label={`${t("internship")} (membuka tab baru)`}
+                className="
+                  rounded-lg
+                  bg-red-600
+                  px-6
+                  py-3
+                  text-center
+                  font-semibold
+                  transition
+                  hover:bg-red-700
+                  focus-visible:outline-none
+                  focus-visible:ring-2
+                  focus-visible:ring-white
+                  focus-visible:ring-offset-2
+                  focus-visible:ring-offset-red-700
+                "
               >
                 {t("internship")}
               </a>
@@ -61,21 +83,42 @@ const tStats = useTranslations("stats");
                 href="https://forms.gle/xw2cRwtvcjyj86Bh7"
                 target="_blank"
                 rel="noopener noreferrer"
-                className="rounded-lg border border-white/20 dark:border-white/10 px-6 py-3 text-center font-semibold transition hover:bg-white hover:text-black"
+                aria-label={`${t("tokutei")} (membuka tab baru)`}
+                className="
+                  rounded-lg
+                  border
+                  border-white/20
+                  px-6
+                  py-3
+                  text-center
+                  font-semibold
+                  transition
+                  hover:bg-white
+                  hover:text-black
+                  focus-visible:outline-none
+                  focus-visible:ring-2
+                  focus-visible:ring-white
+                  focus-visible:ring-offset-2
+                  focus-visible:ring-offset-black
+                  dark:border-white/10
+                "
               >
                 {t("tokutei")}
               </a>
             </div>
 
-            <div className="mt-14 grid max-w-xl grid-cols-1 gap-4 sm:grid-cols-3">
+            <div
+              className="mt-14 grid max-w-xl grid-cols-1 gap-4 sm:grid-cols-3"
+              role="list"
+              aria-label="Statistik LPK SO Kaidou Gakuin"
+            >
               {stats.map((item) => (
                 <div
                   key={item.label}
-                  className="rounded-xl border border-white/10 bg-white/10 dark:bg-white/5 p-4 text-center backdrop-blur"
+                  role="listitem"
+                  className="rounded-xl border border-white/10 bg-white/10 p-4 text-center backdrop-blur dark:bg-white/5"
                 >
-                  <h3 className="text-3xl font-bold">
-                    {item.value}
-                  </h3>
+                  <p className="text-3xl font-bold">{item.value}</p>
 
                   <p className="text-sm text-white/80">
                     {tStats(item.label)}
@@ -83,7 +126,6 @@ const tStats = useTranslations("stats");
                 </div>
               ))}
             </div>
-
           </div>
         </FadeIn>
       </Container>
